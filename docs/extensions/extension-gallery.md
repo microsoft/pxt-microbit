@@ -70,6 +70,10 @@ Many extensions are available to work with interface kits, add-on hardware, or o
 
 ```codecard
 [{
+    "name": "Grove LCD RGB Backlight v4.0",
+    "url": "/pkg/ikaros-ch/pxt-grove-lcd-rgb-v4",
+    "cardType": "package"
+}, {
     "name": "TM1638",
     "url": "/pkg/NathanPervin/pxt-tm1638",
     "cardType": "package"
@@ -609,6 +613,10 @@ Many extensions are available to work with interface kits, add-on hardware, or o
 
 ```codecard
 [{
+  "name": "DFRobot Building Block Expansion Board",
+  "url":"/pkg/DFRobot/pxt-Building-Block-Expansion-Board-for-microbit-UNIHIKER",
+  "cardType": "package"
+}, {
   "name": "Peanut King micro:bit Shield V2",
   "url":"/pkg/peanut-king-solution/pxt-pks-shield-v2",
   "cardType": "package"
@@ -687,6 +695,10 @@ Many extensions are available to work with interface kits, add-on hardware, or o
 }, {
   "name": "Gcube",
   "url":"/pkg/roborisen/gcube",
+  "cardType": "package"
+}, {
+  "name": "Roversa Robotics Roversa",
+  "url":"/pkg/Roversa-Robotics/pxt-roversa-2",
   "cardType": "package"
 }, {
   "name": "Roversa",
@@ -987,6 +999,10 @@ Many extensions are available to work with interface kits, add-on hardware, or o
 
 ```codecard
 [{
+    "name": "EZMAKER Shield",
+    "url": "/pkg/YoungJJlab/pxt-ezmakershield-microbit",
+    "cardType": "package"
+}, {
     "name": "FWD Edu UBit",
     "url": "/pkg/Forward-Education/pxt-fwd-ubit",
     "cardType": "package"
@@ -1152,6 +1168,14 @@ Many extensions are available to work with interface kits, add-on hardware, or o
 ## Utilities
 ```codecard
 [{
+  "name": "BlueMote",
+  "url": "/pkg/AntonsMindstorms/pxt-bluemote",
+  "cardType": "package"
+}, {
+  "name": "RC Pad",
+  "url": "/pkg/ikaros-ch/microbit-rc",
+  "cardType": "package"
+}, {
   "name": "My Controller",
   "url": "/pkg/aorczyk/my-controller",
   "cardType": "package"
