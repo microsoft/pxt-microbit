@@ -6,7 +6,30 @@ Composing some sound, or maybe some music, is done by putting tones to together,
 
 A _note_ is a tone that is recognized as part of music. A note has a name like '**C**'. A note is played for an amount of time called its _duration_. 
 
-On your @boardname@, a note is played on the speaker by sending a signal to it with a certain _frequency_ called [Hertz](https://en.wikipedia.org/wiki/Hertz). Frequency is how fast something vibrates during one second. If you ring a bell that was made to play an '**A**' note, the bell will vibrate at 440 Hertz (440 times per second). So, notes are just certain frequencies that have special names (here is a [table of every note's frequency](https://plastic.audio/note-frequencies/)).
+On your @boardname@, a note is played on the speaker by sending a signal to it with a certain _frequency_ called [Hertz](http://wikipedia.org/wiki/Hertz). Frequency is how fast something vibrates during one second. If you ring a bell that was made to play an '**A**' note, the bell will vibrate at 440 Hertz (440 times per second). So, notes are just certain frequencies that have special names.
+
+### ~ tip
+
+#### Common musical notes
+
+Here's a table of common musical notes in the audible range and their frequencies:
+
+| Note | Octave | Frequency (hz)| Note | Octave | Frequency (Hz)| Note | Octave | Frequency (Hz) |
+| - | - | - |  - | - | - |  - | - | - |
+| C | 3 | 130.81 | **C** | 4 | **261.63** | C | 5 | 523.25 |
+| C# / Db | 3 | 138.59 | C# / Db | 4 | 277.18 | D | 5 | 587.33 |
+| D | 3 | 146.83 | D | 4 | 293.66 |  D | 5 | 587.33 |
+| D# / Eb | 3 | 155.56 | D# / Eb | 4 | 311.13 | D# / Eb | 5 | 622.25 |
+| E | 3 | 164.81 | E | 4 | 329.63 | E | 5 | 659.26 |
+| F | 3 | 174.61 | F | 4 | 349.23 | F | 5 | 698.46 
+| F# / Gb | 3 | 185.00 | F# / Gb | 4 | 369.99 | F# / Gb | 5 | 739.99 |
+| G | 3 | 196.00 | G | 4 | 392.00 | G | 5 | 783.99 |
+| G# / Ab | 3 | 207.65 | G# / Ab | 4 | 415.30 | G# / Ab | 5 | 830.61 |
+| A | 3 | 220.00 | **A** | 4 | **440.00** | A | 5 | 880.00 |
+| A# / Bb | 3 | 233.08 | A# / Bb | 4 | 466.16 | A# / Bb | 5 | 932.33 |
+| B | 3 | 246.94 | B | 4 | 493.88 | B | 5 | 987.77 |
+
+### ~
 
 ### ~ hint
 
@@ -24,13 +47,26 @@ In history, music came from tones that seemed nice to hear. The tones were playe
 
 Basic notes have names that use one of the first nine letters of the alphabet. They are:
 
-``|A|``, ``|B|``, ``|C|``, ``|D|``, ``|E|``, ``|F|``, ``|G|``
+**A**, **B**, **C**, **D**, **E**, **F**, **G**
+
+The note progression repeats and each progression is called an _octave_. The octaves start with note **C** instead of  **A** though:
+
+**C**, **D**, **E**, **F**, **G** **A**, **B**
+
+For each octave, the note may have its octave number written with it:
+
+**C4**, **D4**, **E4**, **F4**, **G4** **A4**, **B4**
+
+Two very common notes are:
+
+* **C4**: known as _middle C_ because it's the middle key on the piano keyboard
+* **A4**: known as _A440_ and is a common tuning reference frequency
 
 There are other notes named like the basic notes but have extra parts to the name called _sharp_ and _flat_. These other notes are just a bit different from the basic notes and have frequencies a little higher or lower than the basic note. This makes music a little more complicated but much more interesting!
 
 Some of these other notes look like:
 
-``|C#|``, ``|Eb|``
+**C#**, **Eb**
 
 When a small amount music or even a song is written down it is called [sheet music](https://wikipedia.org/wiki/Sheet_music).
 
