@@ -999,6 +999,10 @@ Many extensions are available to work with interface kits, add-on hardware, or o
 
 ```codecard
 [{
+    "name": "EZMAKER Shield",
+    "url": "/pkg/YoungJJlab/pxt-ezmakershield-microbit",
+    "cardType": "package"
+}, {
     "name": "FWD Edu UBit",
     "url": "/pkg/Forward-Education/pxt-fwd-ubit",
     "cardType": "package"
