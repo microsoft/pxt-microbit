@@ -47,13 +47,5 @@
     "dependencies": {
         "pxt-common-packages": "14.2.1",
         "pxt-core": "13.3.3"
-    },
-    "overrides": {
-        "@blockly/field-grid-dropdown": {
-            "blockly": "13.1.1"
-        },
-        "@blockly/plugin-workspace-search": {
-            "blockly": "13.1.1"
-        }
     }
 }
