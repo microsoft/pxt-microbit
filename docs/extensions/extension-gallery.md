@@ -774,7 +774,7 @@ Many extensions are available to work with interface kits, add-on hardware, or o
   "cardType": "package"
 }, {
   "name": "Finch 2.0",
-  "url":"/pkg/BirdBrainTechnologies/pxt-finch",
+  "url":"/pkg/RWThrive-Public/pxt-finch",
   "cardType": "package"
 }, {
   "name": "Bouw je BEP",
@@ -802,7 +802,7 @@ Many extensions are available to work with interface kits, add-on hardware, or o
   "cardType": "package"
 }, {
   "name": "Strawbees Robotic Inventions Kit",
-  "url":"/pkg/strawbees/pxt-robotic-inventions",
+  "url":"/pkg/RWThrive-Public/pxt-robotic-inventions",
   "cardType": "package"
 }, {
   "name": "Kitronik :MOVE mini",
@@ -934,7 +934,7 @@ Many extensions are available to work with interface kits, add-on hardware, or o
   "cardType": "package"
 }, {
   "name": "Hummingbird Bit",
-  "url":"/pkg/BirdBrainTechnologies/pxt-hummingbird-bit",
+  "url":"/pkg/RWThrive-Public/pxt-hummingbird-bit",
   "cardType": "package"
 }, {
   "name": "Inex iKB-1 controller board",
