@@ -12,14 +12,13 @@ Luckily, you can use your @boardname@ with sound to talk to Sky 👋
 
 Let's start by making a way to send Morse code messages.
 
-~hint What is Morse code? 🤷🏽
+### ~hint
 
----
-
+#### What is Morse code? 🤷🏽
 Morse code is an alphabet composed of dots (short signals) and dashes (long signals). The message
 **"Hi there!"** is **".... ..  - .... . .-. . -.-.--"** in Morse code.
 
-hint~
+### ~
 
 ■ From the ``||radio:Radio||`` category, get a ``||radio:radio set group [1]||`` and drop it into your empty ``||basic:on start||`` container. You can leave the group ID at `1` or change it to something different (the radio group ID is like a channel number to talk on).  
 ■ From the ``||input:Input||`` category in the toolbox, drag an ``||input:on logo [pressed]||`` container into to your workspace.  
